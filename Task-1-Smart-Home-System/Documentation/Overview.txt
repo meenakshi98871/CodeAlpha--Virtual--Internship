@@ -1,0 +1,20 @@
+Smart Home System Overview
+
+This Smart Home project uses Arduino Uno, a PIR motion sensor, an I2C LCD display, and an LED to detect human movement and show real-time status updates. The system automatically turns on an LED when motion is detected and displays the current state on the LCD.
+
+Components:
+- Arduino Uno
+- PIR Motion Sensor
+- I2C LCD Display
+- LED
+- Resistors
+
+Features:
+- Motion Detection
+- LCD Status Display
+- Automatic LED Activation
+
+Applications:
+- Smart home automation
+- Security monitoring
+- Intrusion detection

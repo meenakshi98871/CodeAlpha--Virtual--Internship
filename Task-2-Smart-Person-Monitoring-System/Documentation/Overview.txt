@@ -1,0 +1,40 @@
+SMART PERSON MONITORING SYSTEM
+
+Project Description:
+
+The Smart Person Monitoring System is designed to detect human presence and monitor environmental conditions in real time. The system uses a PIR sensor to identify.
+
+When a person is detected, the system displays a welcome message on the LCD screen. The collected environmental data is displayed continuously, providing useful monitoring information.
+
+Objectives:
+
+* Detect human presence.
+* Monitor environmental conditions.
+* Provide real-time alerts.
+* Demonstrate IoT and embedded system concepts.
+
+Components Used:
+
+* Arduino Uno
+* PIR Motion Sensor
+* DHT22 Sensor
+* LCD Display
+
+
+System Workflow:
+
+1. PIR sensor monitors movement.
+2. Motion is detected.
+3. LCD displays a welcome message.
+4. Data is displayed on the LCD.
+
+Learning Outcomes:
+
+* Sensor Integration
+* Motion Detection
+* Environmental Monitoring
+* Embedded Systems Programming
+* IoT Application Development
+
+Conclusion:
+The project demonstrates how multiple sensors can be integrated into a single IoT system to provide monitoring, alerting, and environmental sensing capabilities.
